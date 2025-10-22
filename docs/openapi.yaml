@@ -1,0 +1,28 @@
+openapi: 3.0.0
+info:
+  title: CRM API
+  version: '0.1.0'
+paths:
+  /customers:
+    get:
+      summary: List customers
+      responses:
+        '200':
+          description: OK
+    post:
+      summary: Create customer
+      responses:
+        '200':
+          description: Created
+  /customers/{id}:
+    get:
+      summary: Get customer by ID
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: OK

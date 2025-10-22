@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.sqlite3
+*.db
+/.vscode/
+.DS_Store
+instance/
+secrets/
+# local build artifacts
+dist/
+build/
+*.egg-info
